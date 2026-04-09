@@ -222,6 +222,7 @@ uv pip install -r ./requirements.txt
 为了获得更美观的输出效果，可以安装自定义中文字体（如霞鹜文楷）：
 
 ```bash
+# for example:
 uv run python install_font.py "X:\字体\霞鹜文楷LXGW_WenKai\lxgw-wenkai-v1.520\LXGWWenKaiMono-Medium.ttf"
 ```
 
@@ -296,11 +297,3 @@ uv run ./jingongxing.py --graph
 3. 提交更改 (`git commit -m 'Add amazing feature'`)
 4. 推送到分支 (`git push origin feature/amazing-feature`)
 5. 开启 Pull Request
-
-## 📄 许可证
-
-[在此添加许可证信息]
-
-## 📬 联系方式
-
-[在此添加联系方式]
